@@ -1,0 +1,6 @@
+ID	Caso de Teste	Endpoint	Entrada	Saída Esperada
+CT-001	Cadastro de gerente válido	POST /gerente/registrar	dados válidos	201 Created
+CT-002	Login de gerente	POST /gerente/login	credenciais corretas	200 Token JWT
+CT-003	Cadastro de funcionário	POST /funcionario/registrar	gerente autenticado	201 Funcionário criado
+CT-004	Registrar tarefa	POST /tarefa	gerente autenticado	201 Tarefa criada
+CT-005	Registrar tarefa realizada	POST /tarefa/realizada	funcionário autenticado	200 OK
