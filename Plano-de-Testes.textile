@@ -1,11 +1,14 @@
-D	Caso de Teste	Endpoint	Entrada	Saída Esperada
-CT-001	Cadastro de gerente válido	POST /gerente/registrar	Dados válidos (nome, email, senha)	201 Created — Gerente cadastrado
-CT-002	Login de gerente	POST /gerente/login	Credenciais corretas	200 OK — Token JWT retornado
-CT-003	Cadastro de funcionário (gerente autenticado)	POST /funcionario/registrar	Authorization: Bearer <token> + dados válidos	201 Created — Funcionário cadastrado
-CT-004	Falha no cadastro de funcionário sem token	POST /funcionario/registrar	Sem token	401 Unauthorized
-CT-005	Listar funcionários	GET /funcionarios	Token de gerente	200 OK — Lista retornada
-CT-006	Registrar tarefa	POST /tarefa	Token de gerente + dados válidos	201 Created — Tarefa criada
-CT-007	Editar tarefa inexistente	PUT /tarefa/{id}	ID inexistente	404 Not Found
-CT-008	Excluir tarefa	DELETE /tarefa/{id}	Token de gerente	204 No Content
-CT-009	Registrar tarefa realizada	POST /tarefa/realizada	Token de funcionário + tarefaId	200 OK
-CT-010	Consultar progresso do funcionário	GET /progresso	Token de funcionário	200 OK — Progresso retornado
+| ID         | Caso de Teste                                 | Endpoint                      | Entrada                                         | Saída Esperada                           |
+| ---------- | --------------------------------------------- | ----------------------------- | ----------------------------------------------- | ---------------------------------------- |
+| **CT-001** | Cadastro de gerente válido                    | `POST /gerente/registrar`     | Dados válidos (`nome`, `email`, `senha`)        | **201 Created** — Gerente cadastrado     |
+| **CT-002** | Login de gerente                              | `POST /gerente/login`         | Credenciais corretas                            | **200 OK** — Token JWT retornado         |
+| **CT-003** | Cadastro de funcionário (gerente autenticado) | `POST /funcionario/registrar` | `Authorization: Bearer <token>` + dados válidos | **201 Created** — Funcionário cadastrado |
+| **CT-004** | Falha no cadastro de funcionário sem token    | `POST /funcionario/registrar` | Sem token                                       | **401 Unauthorized**                     |
+| **CT-005** | Listar funcionários                           | `GET /funcionarios`           | Token de gerente                                | **200 OK** — Lista retornada             |
+| **CT-006** | Registrar tarefa                              | `POST /tarefa`                | Token de gerente + dados válidos                | **201 Created** — Tarefa criada          |
+| **CT-007** | Editar tarefa inexistente                     | `PUT /tarefa/{id}`            | ID inexistente                                  | **404 Not Found**                        |
+| **CT-008** | Excluir tarefa                                | `DELETE /tarefa/{id}`         | Token de gerente                                | **204 No Content**                       |
+| **CT-009** | Registrar tarefa realizada                    | `POST /tarefa/realizada`      | Token de funcionário + `tarefaId`               | **200 OK**                               |
+| **CT-010** | Consultar progresso do funcionário            | `GET /progresso`              | Token de funcionário                            | **200 OK** — Progresso retornado         |
+
+
