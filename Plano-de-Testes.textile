@@ -1,5 +1,5 @@
 | ID         | Caso de Teste                                 | Endpoint                      | Entrada                                         | Saída Esperada                           |
-| ---------- | --------------------------------------------- | ----------------------------- | ----------------------------------------------- | ---------------------------------------- |
+
 | **CT-001** | Cadastro de gerente válido                    | `POST /gerente/registrar`     | Dados válidos (`nome`, `email`, `senha`)        | **201 Created** — Gerente cadastrado     |
 | **CT-002** | Login de gerente                              | `POST /gerente/login`         | Credenciais corretas                            | **200 OK** — Token JWT retornado         |
 | **CT-003** | Cadastro de funcionário (gerente autenticado) | `POST /funcionario/registrar` | `Authorization: Bearer <token>` + dados válidos | **201 Created** — Funcionário cadastrado |
