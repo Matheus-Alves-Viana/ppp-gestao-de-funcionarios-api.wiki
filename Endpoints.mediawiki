@@ -1,4 +1,4 @@
-🧩 ## Gerente
+🧩  Gerente
 POST /gerente/registrar
 
 Descrição: Registra um novo gerente.
@@ -34,7 +34,7 @@ Responses:
 
 * 401 — Credenciais inválidas.
 
-## 👥 Funcionário
+ 👥 Funcionário
 POST /funcionario/registrar
 
 Descrição: Cadastra um novo funcionário (acesso restrito a gerentes).
